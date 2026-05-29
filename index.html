@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portales de Blas de Lezo II - Auditoría Forense</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header class="hero-section">
+        <div class="container">
+            <p class="tagline"><span class="dot"></span> ESTADÍSTICA II · AUDITORÍA FORENSE</p>
+            <h1>Portales de <span class="text-orange">Blas de Lezo II</span></h1>
+            <h2>Trabajo Final – Estadística II</h2>
+            <div class="hero-cards">
+                <div class="card dark-card">
+                    <p class="card-title">AÑO DEL COLAPSO</p>
+                    <h3>2017</h3>
+                    <p>Cartagena · Bolívar</p>
+                </div>
+                <div class="card dark-card">
+                    <p class="card-title">VÍCTIMAS FATALES</p>
+                    <h3>21</h3>
+                    <p>Colapso progresivo</p>
+                </div>
+                <div class="card dark-card">
+                    <p class="card-title">NIVELES CONSTRUIDOS</p>
+                    <h3>6</h3>
+                    <p>Diseño original: 4</p>
+                </div>
+                <div class="card dark-card">
+                    <p class="card-title">MUESTRAS ANALIZADAS</p>
+                    <h3>30</h3>
+                    <p>Columnas inspeccionadas</p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <!-- CONTEXTO -->
+        <section class="section">
+            <h2 class="section-title">Contexto del Caso</h2>
+            <div class="card light-card border-left-orange">
+                <p>Tras el colapso del edificio Portales de Blas de Lezo II en Cartagena, surgieron sospechas sobre sobrecarga estructural, deficiencias en las columnas y la construcción de dos niveles adicionales por encima de los cuatro aprobados originalmente. Se realizó una auditoría técnica sobre 30 columnas estructurales para determinar si la relación carga/capacidad excedía el límite permitido por la NSR-10.</p>
+            </div>
+        </section>
+
+        <!-- PARÁMETROS TÉCNICOS -->
+        <section class="section">
+            <h2 class="section-title">Parámetros Técnicos y Normativos</h2>
+            <div class="card light-card border-left-orange">
+                <h3 class="sub-title">Información técnica del caso</h3>
+                <div class="info-grid">
+                    <div>
+                        <p class="card-title-small">RESISTENCIA DISEÑO</p>
+                        <h3 class="navy-text big-value">42 t</h3>
+                    </div>
+                    <div>
+                        <p class="card-title-small">NORMA APLICADA</p>
+                        <h3 class="navy-text big-value">NSR-10</h3>
+                    </div>
+                    <div>
+                        <p class="card-title-small">SOBRECARGA CRÍTICA</p>
+                        <h3 class="red-text big-value">R &ge; 1.15</h3>
+                    </div>
+                    <div>
+                        <p class="card-title-small">MÁX. FALLAS PERMITIDAS</p>
+                        <h3 class="navy-text big-value">10%</h3>
+                    </div>
+                </div>
+                <p>La auditoría se desarrolló en dos etapas. Primero se recopilaron los datos técnicos y los ensayos estructurales de laboratorio sobre las 30 columnas inspeccionadas. Posteriormente se calcularon los estimadores muestrales (media, varianza, desviación estándar, error estándar y proporción crítica) para finalmente construir las pruebas de hipótesis Z e interpretar el cumplimiento estructural frente a la NSR-10.</p>
+            </div>
+
+            <div class="grid-2-cols">
+                <div class="card-hyp-blue">
+                    <h3 class="blue-text">Hipótesis Nula</h3>
+                    <h2 class="blue-text hyp-formula">H<sub>0</sub>: &mu; &le; 1</h2>
+                    <p>La relación carga/capacidad promedio cumple con la norma y no existe evidencia de sobrecarga estructural crítica.</p>
+                </div>
+                <div class="card-hyp-orange">
+                    <h3 class="orange-text">Hipótesis Alternativa</h3>
+                    <h2 class="orange-text hyp-formula">H<sub>1</sub>: &mu; &gt; 1</h2>
+                    <p>La relación carga/capacidad promedio supera el límite permitido, indicando riesgo estructural y sobreesfuerzo en las columnas.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- BASE DE DATOS -->
+        <section class="section">
+            <h2 class="section-title">Base de Datos de Laboratorio</h2>
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Columna</th>
+                            <th>Carga (t)</th>
+                            <th>Capacidad (t)</th>
+                            <th>Relación R</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>C-1</td><td>37</td><td>42</td><td class="text-green">0.88</td></tr>
+                        <tr><td>C-2</td><td>38</td><td>42</td><td class="text-green">0.9</td></tr>
+                        <tr><td>C-3</td><td>39</td><td>42</td><td class="text-green">0.92</td></tr>
+                        <tr><td>C-4</td><td>39</td><td>42</td><td class="text-green">0.94</td></tr>
+                        <tr><td>C-5</td><td>40</td><td>42</td><td class="text-green">0.95</td></tr>
+                        <tr><td>C-6</td><td>40</td><td>42</td><td class="text-green">0.96</td></tr>
+                        <tr><td>C-7</td><td>41</td><td>42</td><td class="text-green">0.97</td></tr>
+                        <tr><td>C-8</td><td>41</td><td>42</td><td class="text-green">0.98</td></tr>
+                        <tr><td>C-9</td><td>42</td><td>42</td><td class="text-green">0.99</td></tr>
+                        <tr><td>C-10</td><td>42</td><td>42</td><td class="text-green">1</td></tr>
+                        <tr><td>C-11</td><td>38</td><td>42</td><td class="text-green">0.91</td></tr>
+                        <tr><td>C-12</td><td>39</td><td>42</td><td class="text-green">0.93</td></tr>
+                        <tr><td>C-13</td><td>39</td><td>42</td><td class="text-green">0.94</td></tr>
+                        <tr><td>C-14</td><td>40</td><td>42</td><td class="text-green">0.95</td></tr>
+                        <tr><td>C-15</td><td>40</td><td>42</td><td class="text-green">0.96</td></tr>
+                        <tr><td>C-16</td><td>41</td><td>42</td><td class="text-green">0.97</td></tr>
+                        <tr><td>C-17</td><td>41</td><td>42</td><td class="text-green">0.98</td></tr>
+                        <tr><td>C-18</td><td>42</td><td>42</td><td class="text-green">0.99</td></tr>
+                        <tr><td>C-19</td><td>42</td><td>42</td><td class="text-green">1</td></tr>
+                        <tr><td>C-20</td><td>42</td><td>42</td><td class="text-red">1.01</td></tr>
+                        <tr><td>C-21</td><td>48</td><td>42</td><td class="text-red">1.15</td></tr>
+                        <tr><td>C-22</td><td>49</td><td>42</td><td class="text-red">1.16</td></tr>
+                        <tr><td>C-23</td><td>49</td><td>42</td><td class="text-red">1.17</td></tr>
+                        <tr><td>C-24</td><td>50</td><td>42</td><td class="text-red">1.18</td></tr>
+                        <tr><td>C-25</td><td>50</td><td>42</td><td class="text-red">1.19</td></tr>
+                        <tr><td>C-26</td><td>50</td><td>42</td><td class="text-red">1.2</td></tr>
+                        <tr><td>C-27</td><td>51</td><td>42</td><td class="text-red">1.21</td></tr>
+                        <tr><td>C-28</td><td>48</td><td>42</td><td class="text-red">1.15</td></tr>
+                        <tr><td>C-29</td><td>49</td><td>42</td><td class="text-red">1.16</td></tr>
+                        <tr><td>C-30</td><td>49</td><td>42</td><td class="text-red">1.17</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- COLUMNAS CRÍTICAS -->
+        <section class="section">
+            <h2 class="section-title">Columnas Clasificadas como Críticas</h2>
+            <div class="criticas-wrapper">
+                <p class="criticas-intro">A partir de la base de datos de laboratorio se identificaron las columnas con mayor sobreesfuerzo estructural. Para la prueba de proporción, se clasificó como crítica toda columna cuya relación carga/capacidad fuera igual o superior a 1.15.</p>
+                <div class="table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Columna</th>
+                                <th>Relación R</th>
+                                <th>Clasificación</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>C-21</td><td class="text-red">1.15</td><td><span class="badge-critica">Crítica</span></td></tr>
+                            <tr><td>C-22</td><td class="text-red">1.16</td><td><span class="badge-critica">Crítica</span></td></tr>
+                            <tr><td>C-23</td><td class="text-red">1.17</td><td><span class="badge-critica">Crítica</span></td></tr>
+                            <tr><td>C-24</td><td class="text-red">1.18</td><td><span class="badge-critica">Crítica</span></td></tr>
+                            <tr><td>C-25</td><td class="text-red">1.19</td><td><span class="badge-critica">Crítica</span></td></tr>
+                            <tr><td>C-26</td><td class="text-red">1.2</td><td><span class="badge-critica">Crítica</span></td></tr>
+                            <tr><td>C-27</td><td class="text-red">1.21</td><td><span class="badge-critica">Crítica</span></td></tr>
+                            <tr><td>C-28</td><td class="text-red">1.15</td><td><span class="badge-critica">Crítica</span></td></tr>
+                            <tr><td>C-29</td><td class="text-red">1.16</td><td><span class="badge-critica">Crítica</span></td></tr>
+                            <tr><td>C-30</td><td class="text-red">1.17</td><td><span class="badge-critica">Crítica</span></td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="proporcion-box">
+                    <p class="sub-title navy-text">Cálculo de la Proporción</p>
+                    <p>Se identificaron <strong>10 columnas críticas</strong> de un total de <strong>30 columnas inspeccionadas</strong>.</p>
+                    <h2 class="orange-text formula-grande">p̂ = 10 / 30 = 0.333</h2>
+                </div>
+            </div>
+        </section>
+
+        <!-- PRUEBA DE PROPORCIÓN -->
+        <section class="section">
+            <h2 class="section-title">Prueba de Proporción y Criterio Normativo</h2>
+
+            <div class="grid-2-cols mb-2">
+                <div class="card-variable">
+                    <h3 class="navy-text sub-title">Variable Analizada</h3>
+                    <p class="mb-1">Se clasificaron las 30 columnas inspeccionadas en dos categorías:</p>
+                    <p class="check-item"><span class="check green">✔</span> <strong>Conforme:</strong> Relación carga/capacidad &le; 1</p>
+                    <p class="check-item"><span class="check red">✘</span> <strong>Crítica:</strong> Relación carga/capacidad &gt; 1</p>
+                </div>
+                <div class="card-norma">
+                    <h3 class="orange-text sub-title">Comparación con la Norma</h3>
+                    <p>Según el criterio técnico adoptado para la auditoría estructural, una estructura se considera aceptable si máximo el 10% de sus columnas presentaban sobreesfuerzo crítico. Además, siguiendo criterios de desempeño estructural, se consideró crítica toda columna cuya relación demanda/capacidad superara en un 15% la capacidad de diseño estructural.</p>
+                    <h2 class="orange-text mt-1">p₀ = 0.10</h2>
+                </div>
+            </div>
+
+            <div class="grid-2-cols mb-2">
+                <div class="card-hyp-blue">
+                    <h3 class="blue-text">Hipótesis Nula</h3>
+                    <h2 class="blue-text hyp-formula">H<sub>0</sub>: p &le; 0.10</h2>
+                    <p>La proporción de columnas críticas NO supera el límite permitido por la norma estructural.</p>
+                </div>
+                <div class="card-hyp-orange">
+                    <h3 class="orange-text">Hipótesis Alternativa</h3>
+                    <h2 class="orange-text hyp-formula">H<sub>1</sub>: p &gt; 0.10</h2>
+                    <p>La proporción de columnas con sobrecarga crítica EXCEDE el valor permitido, indicando una condición estructural insegura.</p>
+                </div>
+            </div>
+
+            <!-- Métricas -->
+            <div class="stats-grid mb-2">
+                <div class="stat-card">
+                    <p class="card-title-small">COLUMNAS CRÍTICAS</p>
+                    <h2 class="red-text">10</h2>
+                </div>
+                <div class="stat-card">
+                    <p class="card-title-small">PROPORCIÓN MUESTRAL</p>
+                    <h2 class="orange-text">0.333</h2>
+                </div>
+                <div class="stat-card">
+                    <p class="card-title-small">ESTADÍSTICO Z</p>
+                    <h2 class="blue-text">4.260</h2>
+                </div>
+                <div class="stat-card">
+                    <p class="card-title-small">VALOR P</p>
+                    <h2 class="red-text">0.078</h2>
+                </div>
+            </div>
+
+            <!-- Detalles estadísticos -->
+            <div class="card-interpretacion">
+                <div class="detail-grid">
+                    <div>
+                        <p><strong>Moda:</strong> 0.940</p>
+                        <p><strong>Mediana:</strong> 0.985</p>
+                        <p><strong>Varianza:</strong> 0.0012</p>
+                    </div>
+                    <div>
+                        <p><strong>Error estándar:</strong> 0.01987</p>
+                        <p><strong>IC superior:</strong> 1.08006</p>
+                        <p><strong>IC inferior:</strong> 0.97794</p>
+                    </div>
+                </div>
+                <h3 class="titulo-interpretacion">Interpretación Técnica</h3>
+                <p>La prueba de proporción mostró que aproximadamente el 33.3% de las columnas inspeccionadas presentaban sobrecarga estructural crítica, superando el límite normativo del 10%. Con un estadístico Z = 4.260 y un valor p = 0.078, no existe evidencia estadística suficiente para rechazar H₀ bajo un nivel de significancia de α = 0.01.</p>
+            </div>
+        </section>
+
+        <!-- RESULTADOS ESTADÍSTICOS -->
+        <section class="section-resultados">
+            <h2 class="section-title">Resultados Estadísticos e Inferenciales</h2>
+            <div class="resultados-bg">
+                <div class="stats-grid-4">
+                    <div class="stat-card-big">
+                        <p class="card-title-small">MEDIA MUESTRAL</p>
+                        <h2 class="blue-text">1.029</h2>
+                    </div>
+                    <div class="stat-card-big">
+                        <p class="card-title-small">DESVIACIÓN ESTÁNDAR</p>
+                        <h2 class="orange-text">0.109</h2>
+                    </div>
+                    <div class="stat-card-big">
+                        <p class="card-title-small">VALOR P</p>
+                        <h2 class="red-text">0.313</h2>
+                    </div>
+                    <div class="stat-card-big">
+                        <p class="card-title-small">DECISIÓN</p>
+                        <h2 class="green-text">No rechazar<br>H₀</h2>
+                        <p class="small-note">Z = 1.46</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ERRORES TIPO I Y II -->
+        <section class="section-errores">
+            <h2 class="section-title">Errores Tipo I y Tipo II</h2>
+            <div class="grid-2-cols">
+                <div class="card-error-i">
+                    <h3 class="titulo-error-i">Error Tipo I</h3>
+                    <p>Concluir que existe sobrecarga estructural cuando realmente la estructura era segura. Esto podría generar pérdidas económicas, demandas y demoliciones innecesarias.</p>
+                </div>
+                <div class="card-error-ii">
+                    <h3 class="titulo-error-ii">Error Tipo II</h3>
+                    <p>No detectar una estructura realmente defectuosa. Este error podría ocasionar colapsos futuros, víctimas humanas y fallas progresivas.</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer-section">
+        <div class="container text-center">
+            <h2>Dictamen Técnico Final</h2>
+            <p class="footer-text">El análisis estadístico inferencial realizado sobre las 30 muestras estructurales permite concluir que la estructura presentaba niveles de sobrecarga progresiva incompatibles con los límites establecidos por la NSR-10. La evidencia sugiere que la ampliación ilegal de niveles y las deficiencias constructivas incrementaron progresivamente las cargas estructurales, llevando varias columnas a estados de sobreesfuerzo incompatibles con los márgenes de seguridad exigidos por la NSR-10.</p>
+            <div class="authors">
+                <p class="tagline-footer">UNIVERSIDAD CATÓLICA LUIS AMIGÓ · ESTADÍSTICA II</p>
+                <p>
+                    <strong>Autores:</strong><br>
+                    María Isabel Vásquez Gallego<br>
+                    Sebastián Estrada Moreno<br>
+                    Sharay Andrea Montoya Sierra<br>
+                    Luis Adolfo Torres Prada<br>
+                    Omar Alirio Rolón
+                </p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
